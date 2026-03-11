@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B2SHC Scheduler - Screenflow Map</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #f8fafc;
+      }
+      .flow-card {
+        transition: transform 0.2s;
+        min-width: 200px; /* Ensures cards don't squish during horizontal scroll */
+      }
+      .flow-card:hover {
+        transform: translateY(-5px);
+      }
+      .arrow {
+        color: #94a3b8;
+        font-size: 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 40px;
+      }
+      /* Custom Scrollbar for the horizontal flow */
+      .custom-scrollbar::-webkit-scrollbar {
+        height: 8px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f1f5f9;
+        border-radius: 10px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 10px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+    </style>
+  </head>
+  <body class="p-4 md:p-8">
+    <header class="mb-8 md:mb-12 text-center">
+      <h1 class="text-2xl md:text-4xl font-bold text-slate-800 mb-2">
+        <i class="fa-solid fa-school-flag text-blue-600"></i> Back-2-School
+        Health Clinic Scheduler
+      </h1>
+      <p class="text-slate-500 text-base md:text-lg">
+        System Screenflow & Requirement Map
+      </p>
+    </header>
+
+    <section class="mb-16">
+      <div class="flex items-center mb-6 border-b-2 border-blue-500 pb-2">
+        <i class="fa-solid fa-users text-xl md:text-2xl text-blue-500 mr-3"></i>
+        <h2 class="text-xl md:text-2xl font-bold text-slate-700">
+          Parent / Guardian & Kiosk Flow
+        </h2>
+      </div>
+
+      <div class="overflow-x-auto pb-6 custom-scrollbar">
+        <div class="flex flex-nowrap gap-4 min-w-max p-2">
+          <div
+            class="flow-card bg-white p-4 rounded-xl shadow-sm border-t-4 border-blue-400"
+          >
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >1. Screening</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-filter"></i> Pre-Reg
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              Eligibility check for school enrollment services.
+            </p>
+          </div>
+
+          <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+          <div
+            class="flow-card bg-white p-4 rounded-xl shadow-sm border-t-4 border-blue-400"
+          >
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >2. Identity</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-user-plus"></i> Account
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              Contact details & mandatory SMS verification.
+            </p>
+          </div>
+
+          <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+          <div
+            class="flow-card bg-white p-4 rounded-xl shadow-sm border-t-4 border-blue-400"
+          >
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >3. Child</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-child"></i> Profile
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              Insurance check: Medicaid/Uninsured allowed.
+            </p>
+          </div>
+
+          <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+          <div
+            class="flow-card bg-white p-4 rounded-xl shadow-sm border-t-4 border-blue-400"
+          >
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >4. Review</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-shield-check"></i> Duplicates
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              System checks Name + DOB to prevent overbooking.
+            </p>
+          </div>
+
+          <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+          <div
+            class="flow-card bg-white p-4 rounded-xl shadow-sm border-t-4 border-blue-400"
+          >
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >5. Location</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-map-location-dot"></i> Select
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              Choose location & 1 of 4 fixed time slots.
+            </p>
+          </div>
+
+          <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+          <div
+            class="flow-card bg-white p-4 rounded-xl shadow-sm border-t-4 border-blue-400"
+          >
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >6. Logic</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-robot"></i> Service
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              Auto-assign service type based on logic.
+            </p>
+          </div>
+
+          <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+          <div
+            class="flow-card bg-white p-4 rounded-xl shadow-sm border-t-4 border-blue-400"
+          >
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >7. Secure</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-credit-card"></i> Payment
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              $10 non-refundable admin fee per account.
+            </p>
+          </div>
+
+          <div class="arrow">
+            <i class="fa-solid fa-circle-check text-green-500"></i>
+          </div>
+
+          <div
+            class="flow-card bg-green-50 p-4 rounded-xl shadow-sm border-2 border-green-200"
+          >
+            <span class="text-xs font-bold text-green-600 uppercase"
+              >8. Done</span
+            >
+            <h3 class="font-bold text-slate-800 mt-1">
+              <i class="fa-solid fa-qrcode"></i> Confirm
+            </h3>
+            <p class="text-xs text-slate-500 mt-2">
+              QR Code generated; Email/SMS reminders sent.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+      <section>
+        <div class="flex items-center mb-6 border-b-2 border-purple-500 pb-2">
+          <i class="fa-solid fa-gears text-2xl text-purple-500 mr-3"></i>
+          <h2 class="text-2xl font-bold text-slate-700">
+            Clinic Administrator
+          </h2>
+        </div>
+        <div class="space-y-4">
+          <div class="flex bg-white p-4 rounded-lg shadow-sm items-start">
+            <div class="bg-purple-100 p-3 rounded-lg mr-4 text-purple-600">
+              <i class="fa-solid fa-calendar-days"></i>
+            </div>
+            <div>
+              <h4 class="font-bold">Event Management</h4>
+              <p class="text-sm text-slate-600">
+                Add/edit locations, dates, and set capacities.
+              </p>
+            </div>
+          </div>
+          <div class="flex bg-white p-4 rounded-lg shadow-sm items-start">
+            <div class="bg-purple-100 p-3 rounded-lg mr-4 text-purple-600">
+              <i class="fa-solid fa-toggle-on"></i>
+            </div>
+            <div>
+              <h4 class="font-bold">Same-Day Override</h4>
+              <p class="text-sm text-slate-600">
+                Enable "School Physical Only" for walk-ups.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="flex items-center mb-6 border-b-2 border-emerald-500 pb-2">
+          <i
+            class="fa-solid fa-clipboard-check text-2xl text-emerald-500 mr-3"
+          ></i>
+          <h2 class="text-2xl font-bold text-slate-700">Clinic Intake Staff</h2>
+        </div>
+        <div class="space-y-4">
+          <div class="flex bg-white p-4 rounded-lg shadow-sm items-start">
+            <div class="bg-emerald-100 p-3 rounded-lg mr-4 text-emerald-600">
+              <i class="fa-solid fa-barcode"></i>
+            </div>
+            <div>
+              <h4 class="font-bold">Patient Check-In</h4>
+              <p class="text-sm text-slate-600">
+                Verify QR code and time window compliance.
+              </p>
+            </div>
+          </div>
+          <div class="flex bg-white p-4 rounded-lg shadow-sm items-start">
+            <div class="bg-emerald-100 p-3 rounded-lg mr-4 text-emerald-600">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <div>
+              <h4 class="font-bold">Stage Tracking</h4>
+              <p class="text-sm text-slate-600">
+                Update progression through clinic stages.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer
+      class="mt-16 pt-8 border-t border-slate-200 text-center text-slate-400 text-sm"
+    >
+      <p>
+        &copy; 2026 Project LINK - Back2School Clinic Scheduler Documentation
+      </p>
+    </footer>
+  </body>
+</html>
